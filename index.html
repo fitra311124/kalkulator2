@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator Sederhana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Kalkulator Sederhana</h2>
+
+    <label for="angka1">Angka pertama</label>
+    <input type="number" id="angka1" placeholder="masukkan angka pertama">
+
+    <label for="angka2">Angka Kedua</label>
+    <input type="number" id="angka2" placeholder="masukkan angka kedua">
+
+    <div class="buttons">
+      <button onclick="hitung('+')">+</button>
+      <button onclick="hitung('-')">−</button>
+      <button onclick="hitung('*')">×</button>
+      <button onclick="hitung('/')">÷</button>
+    </div>
+
+    <div class="hasil-box"> 
+      <p>Hasil</p>
+      <h3 id="hasil">0</h3>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
